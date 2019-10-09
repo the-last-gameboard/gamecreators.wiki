@@ -1,0 +1,1 @@
+Welcome to the gamecreators wiki!  We actively seek out our game creator's input as we are all part of the same gaming community.  We'll provide more structure soon, but for now, please Sign-up at [LastGameboard.com](https://lastgameboard.com/game-creator-community/) for updates!
